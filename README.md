@@ -1,16 +1,104 @@
-## Hi there 👋
 
-<!--
-**AkshitLekhwar/AkshitLekhwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 👋 Hey, I'm Akshit Lekhwar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### AI/ML Enthusiast | C++ Programmer | Aspiring Software Developer
+
+*Building my skills, solving problems, and turning ideas into projects.*
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;AI+%26+Machine+Learning+Enthusiast;DSA+%7C+C%2B%2B+%7C+Python;Always+Learning+Something+New!" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech Computer Science Student
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 💻 Practicing Data Structures and Algorithms using C++
+- 🐍 Exploring Python and Machine Learning
+- 🚀 Building projects and improving my development skills
+- 🎯 Goal: Become a skilled Software Developer and AI/ML Engineer
+
+---
+
+## 🧠 Technical Interests
+
+- Artificial Intelligence & Machine Learning
+- Machine Learning Algorithms & Optimization
+- Data Structures & Algorithms
+- Data Analysis with NumPy, Pandas & Matplotlib
+- Model Building with Scikit-learn
+- Software Development & System Design
+
+---
+
+## 🛠️ Languages & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,c,html,css,git,github,vscode,linux&theme=dark" />
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AkshitLekhwar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshitLekhwar&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AkshitLekhwar&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkshitLekhwar&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/AkshitLekhwar">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Add your LinkedIn URL below -->
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Consistency is the key to becoming better every day."
+
+⭐ Thanks for visiting my profile!
+
+</div>
