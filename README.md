@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science Student
+- 🎓 B.Tech Computer Science Student (2nd Year)
 - 🤖 Interested in Artificial Intelligence & Machine Learning
 - 💻 Practicing Data Structures and Algorithms using C++
 - 🐍 Exploring Python and Machine Learning
@@ -49,7 +49,7 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AkshitLekhwar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AkshitLekhwar&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshitLekhwar&layout=compact&theme=tokyonight&hide_border=true" />
 
@@ -77,18 +77,34 @@
 
 ---
 
-## 🌐 Connect With Me
+## 🚀 Featured Projects
 
-<div align="center">
+### 🔹 [Semantic Image Retrieval Using HNSW Indexing](https://github.com/ashutoshanthwall/semantic_image_retrieval_using_hnsw_indexing)
+
+An intelligent image retrieval system that uses semantic embeddings and HNSW indexing to efficiently search and retrieve relevant images.
+
+- **Technologies:** `Python` `Embeddings` `HNSW` `Data Structures` `Indexing`
+- **My Contributions:** Dataset downloading, validation and cleaning, embedding storage, configuration and manifest, and index building.
+- **Repository:** [View Project](https://github.com/ashutoshanthwall/semantic_image_retrieval_using_hnsw_indexing)
+
+---
+
+## 📫 Contact & Connect
+
+Feel free to connect, collaborate, or discuss technology:
+
+<div align="left">
 
 <a href="https://github.com/AkshitLekhwar">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-AkshitLekhwar-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add your LinkedIn URL below -->
-
 <a href="https://www.linkedin.com/in/akshit-lekhwar-15771b384/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/akshit-lekhwar/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 </div>
