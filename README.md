@@ -92,8 +92,3 @@ Feel free to connect, collaborate, or discuss technology:
 
 <div align="center">
 
-### 💡 "Consistency is the key to becoming better every day."
-
-⭐ Thanks for visiting my profile!
-
-</div>
