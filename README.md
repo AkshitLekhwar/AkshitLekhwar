@@ -67,17 +67,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkshitLekhwar&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
----
 
 ## 🐍 Contribution Snake
 
@@ -94,15 +83,7 @@
 
 ## 🚀 Featured Projects
 
-### 🔹 [Semantic Image Retrieval Using HNSW Indexing](https://github.com/ashutoshanthwall/semantic_image_retrieval_using_hnsw_indexing)
 
-An intelligent image retrieval system that uses semantic embeddings and HNSW indexing to efficiently search and retrieve relevant images.
-
-- **Technologies:** `Python` `Embeddings` `HNSW` `Data Structures` `Indexing`
-- **My Contributions:** Dataset downloading, validation and cleaning, embedding storage, configuration and manifest, and index building.
-- **Repository:** [View Project](https://github.com/ashutoshanthwall/semantic_image_retrieval_using_hnsw_indexing)
-
----
 
 ## 📫 Contact & Connect
 
